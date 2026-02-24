@@ -6,7 +6,8 @@
 import { Platform } from 'react-native';
 
 const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Keep a colored accent in dark mode so buttons/headers remain readable with white text.
+const tintColorDark = '#0a7ea4';
 
 export const Colors = {
   light: {
